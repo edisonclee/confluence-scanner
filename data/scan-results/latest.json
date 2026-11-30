@@ -2,35 +2,35 @@
   "scanners" : {
     "bb50" : {
       "status" : {
-        "attemptedAt" : "2026-11-30T02:00:29.635466481Z",
+        "attemptedAt" : "2026-11-30T03:00:27.815911766Z",
         "state" : "SUCCESS",
         "symbolsScanned" : 513,
         "symbolsFailed" : 0
       },
       "latestSuccessfulResult" : {
         "data" : {
-          "generatedAt" : "2026-11-30T02:07:47.465245399",
-          "downloadSeconds" : 437.742034907,
-          "scanSeconds" : 0.015851561,
-          "totalSeconds" : 437.761787591,
+          "generatedAt" : "2026-11-30T03:08:11.862743179",
+          "downloadSeconds" : 463.963526192,
+          "scanSeconds" : 0.0123646,
+          "totalSeconds" : 463.978932007,
           "symbolsScanned" : 513,
-          "totalMatches" : 422,
-          "multiTimeframeMatches" : 85,
+          "totalMatches" : 414,
+          "multiTimeframeMatches" : 82,
           "multiTimeframe" : [ {
             "symbol" : "TAKEUSDT",
             "timeframes" : [ "W1", "D1" ],
             "largestBbWidthPercent" : 51.03326
           }, {
             "symbol" : "FOLKSUSDT",
-            "timeframes" : [ "W1", "H1" ],
+            "timeframes" : [ "H4", "W1", "H1" ],
             "largestBbWidthPercent" : 36.104128
           }, {
             "symbol" : "BTCUSDT",
-            "timeframes" : [ "H4", "MN1" ],
+            "timeframes" : [ "MN1", "H4" ],
             "largestBbWidthPercent" : 18.866403
           }, {
             "symbol" : "BNBUSDT",
-            "timeframes" : [ "H4", "H1", "MN1" ],
+            "timeframes" : [ "MN1", "H4" ],
             "largestBbWidthPercent" : 16.4887
           }, {
             "symbol" : "GTCUSDT",
@@ -38,7 +38,7 @@
             "largestBbWidthPercent" : 16.392045
           }, {
             "symbol" : "PORTALUSDT",
-            "timeframes" : [ "H4", "W1", "H1", "D1" ],
+            "timeframes" : [ "H4", "D1" ],
             "largestBbWidthPercent" : 16.099717
           }, {
             "symbol" : "UNIUSDT",
@@ -49,25 +49,25 @@
             "timeframes" : [ "H4", "W1", "H1" ],
             "largestBbWidthPercent" : 13.127996
           }, {
-            "symbol" : "ORCAUSDT",
-            "timeframes" : [ "W1", "H1" ],
-            "largestBbWidthPercent" : 10.644584
-          }, {
             "symbol" : "STXUSDT",
             "timeframes" : [ "H4", "W1", "H1" ],
             "largestBbWidthPercent" : 10.30967
           }, {
-            "symbol" : "GPSUSDT",
-            "timeframes" : [ "W1", "D1" ],
-            "largestBbWidthPercent" : 8.283949
-          }, {
             "symbol" : "TAGUSDT",
-            "timeframes" : [ "H1", "D1" ],
+            "timeframes" : [ "D1", "H1" ],
             "largestBbWidthPercent" : 7.407117
           }, {
             "symbol" : "NAORISUSDT",
             "timeframes" : [ "H4", "D1" ],
             "largestBbWidthPercent" : 4.120162
+          }, {
+            "symbol" : "CYSUSDT",
+            "timeframes" : [ "H4", "H1" ],
+            "largestBbWidthPercent" : 3.6616
+          }, {
+            "symbol" : "TRUSTUSDT",
+            "timeframes" : [ "H4", "D1" ],
+            "largestBbWidthPercent" : 3.284348
           }, {
             "symbol" : "NVDAUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -76,10 +76,6 @@
             "symbol" : "ZILUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 1.870399
-          }, {
-            "symbol" : "RPLUSDT",
-            "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 1.845318
           }, {
             "symbol" : "SAGAUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -97,9 +93,9 @@
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 1.645659
           }, {
-            "symbol" : "VVVUSDT",
+            "symbol" : "FLUIDUSDT",
             "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 1.573855
+            "largestBbWidthPercent" : 1.581357
           }, {
             "symbol" : "STABLEUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -125,17 +121,17 @@
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 1.328297
           }, {
-            "symbol" : "AVNTUSDT",
-            "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 1.326957
-          }, {
             "symbol" : "TURBOUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 1.324343
           }, {
-            "symbol" : "AIXBTUSDT",
+            "symbol" : "NOMUSDT",
             "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 1.247474
+            "largestBbWidthPercent" : 1.302153
+          }, {
+            "symbol" : "WALUSDT",
+            "timeframes" : [ "H4", "H1" ],
+            "largestBbWidthPercent" : 1.229074
           }, {
             "symbol" : "UBUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -156,6 +152,10 @@
             "symbol" : "POLYXUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 1.16258
+          }, {
+            "symbol" : "FARTCOINUSDT",
+            "timeframes" : [ "H4", "H1" ],
+            "largestBbWidthPercent" : 1.137606
           }, {
             "symbol" : "ENAUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -201,13 +201,13 @@
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 1.089052
           }, {
+            "symbol" : "CELRUSDT",
+            "timeframes" : [ "H4", "H1" ],
+            "largestBbWidthPercent" : 1.080474
+          }, {
             "symbol" : "MEWUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 1.059432
-          }, {
-            "symbol" : "LPTUSDT",
-            "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 1.045704
           }, {
             "symbol" : "SFPUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -221,13 +221,13 @@
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.999095
           }, {
+            "symbol" : "ENJUSDT",
+            "timeframes" : [ "H4", "H1" ],
+            "largestBbWidthPercent" : 0.997047
+          }, {
             "symbol" : "ETCUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.991509
-          }, {
-            "symbol" : "KATUSDT",
-            "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.990263
           }, {
             "symbol" : "GRTUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -237,14 +237,6 @@
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.980455
           }, {
-            "symbol" : "USUALUSDT",
-            "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.960882
-          }, {
-            "symbol" : "SPXUSDT",
-            "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.956075
-          }, {
             "symbol" : "ZRXUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.948227
@@ -252,10 +244,6 @@
             "symbol" : "APTUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.933705
-          }, {
-            "symbol" : "DIAUSDT",
-            "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.932281
           }, {
             "symbol" : "KASUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -265,9 +253,9 @@
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.931778
           }, {
-            "symbol" : "XANUSDT",
+            "symbol" : "ALTUSDT",
             "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.915434
+            "largestBbWidthPercent" : 0.909127
           }, {
             "symbol" : "ZBTUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -277,17 +265,13 @@
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.898512
           }, {
-            "symbol" : "LUMIAUSDT",
-            "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.893161
-          }, {
             "symbol" : "GASUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.883009
           }, {
-            "symbol" : "LQTYUSDT",
+            "symbol" : "XVSUSDT",
             "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.881799
+            "largestBbWidthPercent" : 0.873372
           }, {
             "symbol" : "CAKEUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -297,21 +281,25 @@
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.861804
           }, {
+            "symbol" : "IOTXUSDT",
+            "timeframes" : [ "H4", "H1" ],
+            "largestBbWidthPercent" : 0.85812
+          }, {
             "symbol" : "TURTLEUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.854356
-          }, {
-            "symbol" : "DASHUSDT",
-            "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.85298
           }, {
             "symbol" : "NEWTUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.852081
           }, {
-            "symbol" : "OPUSDT",
+            "symbol" : "DOGSUSDT",
             "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.828313
+            "largestBbWidthPercent" : 0.844311
+          }, {
+            "symbol" : "WOOUSDT",
+            "timeframes" : [ "H4", "H1" ],
+            "largestBbWidthPercent" : 0.828761
           }, {
             "symbol" : "SOLUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -321,13 +309,17 @@
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.752501
           }, {
-            "symbol" : "DOLOUSDT",
+            "symbol" : "EDUUSDT",
             "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.73162
+            "largestBbWidthPercent" : 0.74883
           }, {
             "symbol" : "ALPINEUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.727253
+          }, {
+            "symbol" : "DOLOUSDT",
+            "timeframes" : [ "H4", "H1" ],
+            "largestBbWidthPercent" : 0.724074
           }, {
             "symbol" : "GMTUSDT",
             "timeframes" : [ "H4", "H1" ],
@@ -349,10 +341,6 @@
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.621563
           }, {
-            "symbol" : "POLUSDT",
-            "timeframes" : [ "H4", "H1" ],
-            "largestBbWidthPercent" : 0.605026
-          }, {
             "symbol" : "BSVUSDT",
             "timeframes" : [ "H4", "H1" ],
             "largestBbWidthPercent" : 0.537637
@@ -360,751 +348,747 @@
           "timeframes" : [ {
             "timeframe" : "H1",
             "results" : [ {
-              "symbol" : "MMTUSDT",
+              "symbol" : "PARTIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 2.863328
+              "bbWidthPercent" : 3.004152
+            }, {
+              "symbol" : "THEUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 2.931846
+            }, {
+              "symbol" : "UPUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 2.734129
             }, {
               "symbol" : "LISTAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 2.15901
+              "bbWidthPercent" : 2.119276
             }, {
               "symbol" : "CVCUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.907807
+              "bbWidthPercent" : 1.841535
             }, {
-              "symbol" : "ACEUSDT",
+              "symbol" : "AEONUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.891328
+              "bbWidthPercent" : 1.822933
             }, {
-              "symbol" : "SAPIENUSDT",
+              "symbol" : "WCTUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.728387
-            }, {
-              "symbol" : "ATUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 1.57468
+              "bbWidthPercent" : 1.618914
             }, {
               "symbol" : "XAIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.572978
-            }, {
-              "symbol" : "CYSUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 1.497874
-            }, {
-              "symbol" : "NIGHTUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 1.490215
-            }, {
-              "symbol" : "2ZUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 1.478585
+              "bbWidthPercent" : 1.505272
             }, {
               "symbol" : "BLESSUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.473439
+              "bbWidthPercent" : 1.471673
+            }, {
+              "symbol" : "NIGHTUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 1.451278
             }, {
               "symbol" : "RIFUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.451783
+              "bbWidthPercent" : 1.44567
+            }, {
+              "symbol" : "2ZUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 1.418079
+            }, {
+              "symbol" : "ARIAUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 1.410878
+            }, {
+              "symbol" : "BMTUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 1.395267
             }, {
               "symbol" : "USUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.421346
+              "bbWidthPercent" : 1.381742
+            }, {
+              "symbol" : "VELVETUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 1.379908
             }, {
               "symbol" : "APRUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.407881
+              "bbWidthPercent" : 1.360461
             }, {
               "symbol" : "4STOCKUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.404648
-            }, {
-              "symbol" : "GENIUSUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 1.354702
+              "bbWidthPercent" : 1.359694
             }, {
               "symbol" : "HEIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.318736
+              "bbWidthPercent" : 1.318069
+            }, {
+              "symbol" : "GENIUSUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 1.278642
             }, {
               "symbol" : "CARVUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.277284
+              "bbWidthPercent" : 1.218872
+            }, {
+              "symbol" : "ASTRUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 1.187832
+            }, {
+              "symbol" : "TREEUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 1.178574
             }, {
               "symbol" : "DYMUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.240348
+              "bbWidthPercent" : 1.170185
             }, {
               "symbol" : "FLOCKUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.23104
+              "bbWidthPercent" : 1.167133
             }, {
-              "symbol" : "KAITOUSDT",
+              "symbol" : "USTCUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.19631
+              "bbWidthPercent" : 1.159804
             }, {
               "symbol" : "ZAMAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.170714
+              "bbWidthPercent" : 1.121113
+            }, {
+              "symbol" : "KAITOUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 1.120797
             }, {
               "symbol" : "HYPERUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.168902
-            }, {
-              "symbol" : "MIRAUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 1.137259
+              "bbWidthPercent" : 1.074715
             }, {
               "symbol" : "REDUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.123749
+              "bbWidthPercent" : 1.069912
             }, {
-              "symbol" : "SOPHUSDT",
+              "symbol" : "MIRAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.112594
+              "bbWidthPercent" : 1.066078
             }, {
               "symbol" : "RVNUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.107649
+              "bbWidthPercent" : 1.057071
             }, {
-              "symbol" : "NOMUSDT",
+              "symbol" : "0GUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.082383
+              "bbWidthPercent" : 1.04964
             }, {
-              "symbol" : "SCRUSDT",
+              "symbol" : "SOPHUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.069288
-            }, {
-              "symbol" : "HEMIUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 1.068994
-            }, {
-              "symbol" : "MOCAUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 1.051217
+              "bbWidthPercent" : 1.048191
             }, {
               "symbol" : "SENTUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.04637
+              "bbWidthPercent" : 1.024957
             }, {
-              "symbol" : "LINEAUSDT",
+              "symbol" : "HEMIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.026074
+              "bbWidthPercent" : 1.023432
+            }, {
+              "symbol" : "BROCCOLIUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 1.007364
             }, {
               "symbol" : "WUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.020285
+              "bbWidthPercent" : 1.001354
             }, {
-              "symbol" : "JTOUSDT",
+              "symbol" : "SCRUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.01456
+              "bbWidthPercent" : 0.990506
             }, {
-              "symbol" : "LAUSDT",
+              "symbol" : "SYNUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.010667
+              "bbWidthPercent" : 0.980587
+            }, {
+              "symbol" : "MOCAUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.975826
+            }, {
+              "symbol" : "ALCHUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.969539
+            }, {
+              "symbol" : "LINEAUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.959516
             }, {
               "symbol" : "SKLUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.007963
+              "bbWidthPercent" : 0.948256
             }, {
               "symbol" : "ORDERUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 1.006296
+              "bbWidthPercent" : 0.947637
             }, {
               "symbol" : "CKBUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.991412
+              "bbWidthPercent" : 0.946925
+            }, {
+              "symbol" : "LAUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.939088
             }, {
               "symbol" : "CGPTUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.982663
+              "bbWidthPercent" : 0.935364
             }, {
-              "symbol" : "ZKCUSDT",
+              "symbol" : "JTOUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.979469
+              "bbWidthPercent" : 0.933443
             }, {
-              "symbol" : "TNSRUSDT",
+              "symbol" : "ARKUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.977011
-            }, {
-              "symbol" : "VANAUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.971353
+              "bbWidthPercent" : 0.932497
             }, {
               "symbol" : "GRASSUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.97131
+              "bbWidthPercent" : 0.928541
+            }, {
+              "symbol" : "TNSRUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.922866
+            }, {
+              "symbol" : "ONEUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.916714
+            }, {
+              "symbol" : "ZKCUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.913625
+            }, {
+              "symbol" : "VANAUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.912459
             }, {
               "symbol" : "SOMIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.969128
-            }, {
-              "symbol" : "HOTUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.962915
+              "bbWidthPercent" : 0.912278
             }, {
               "symbol" : "TOSHIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.958529
-            }, {
-              "symbol" : "AUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.955009
-            }, {
-              "symbol" : "TSTUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.9525
-            }, {
-              "symbol" : "PRLUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.946418
+              "bbWidthPercent" : 0.911714
             }, {
               "symbol" : "GWEIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.94527
+              "bbWidthPercent" : 0.911188
             }, {
-              "symbol" : "UAIUSDT",
+              "symbol" : "UMAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.942811
+              "bbWidthPercent" : 0.904075
+            }, {
+              "symbol" : "TSTUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.903524
+            }, {
+              "symbol" : "BIOUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.901664
+            }, {
+              "symbol" : "USUALUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.893381
             }, {
               "symbol" : "KOMAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.942031
+              "bbWidthPercent" : 0.890639
             }, {
-              "symbol" : "CUSDT",
+              "symbol" : "AUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.922016
+              "bbWidthPercent" : 0.89
             }, {
-              "symbol" : "OPENUSDT",
+              "symbol" : "INUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.916641
+              "bbWidthPercent" : 0.888906
             }, {
-              "symbol" : "ROSEUSDT",
+              "symbol" : "UAIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.912103
+              "bbWidthPercent" : 0.886281
+            }, {
+              "symbol" : "PRLUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.884629
+            }, {
+              "symbol" : "LQTYUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.883571
             }, {
               "symbol" : "GALAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.911132
+              "bbWidthPercent" : 0.878837
             }, {
-              "symbol" : "CPUSDT",
+              "symbol" : "ROSEUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.910903
+              "bbWidthPercent" : 0.872212
             }, {
-              "symbol" : "FLOWUSDT",
+              "symbol" : "CUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.903978
+              "bbWidthPercent" : 0.866229
+            }, {
+              "symbol" : "OPENUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.862923
             }, {
               "symbol" : "ATOMUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.900118
+              "bbWidthPercent" : 0.861239
+            }, {
+              "symbol" : "CPUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.858422
+            }, {
+              "symbol" : "NMRUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.850249
+            }, {
+              "symbol" : "FLOWUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.842039
             }, {
               "symbol" : "ALLOUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.899751
-            }, {
-              "symbol" : "BIRBUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.890002
-            }, {
-              "symbol" : "XPINUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.889155
-            }, {
-              "symbol" : "KERNELUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.888402
+              "bbWidthPercent" : 0.839815
             }, {
               "symbol" : "REUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.883022
-            }, {
-              "symbol" : "AWEUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.882003
-            }, {
-              "symbol" : "ALICEUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.881414
+              "bbWidthPercent" : 0.83
             }, {
               "symbol" : "PLUMEUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.880931
+              "bbWidthPercent" : 0.828337
             }, {
-              "symbol" : "TAIKOUSDT",
+              "symbol" : "XPINUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.868508
-            }, {
-              "symbol" : "SLPUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.868485
-            }, {
-              "symbol" : "ILVUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.862893
+              "bbWidthPercent" : 0.827311
             }, {
               "symbol" : "WIFUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.857973
+              "bbWidthPercent" : 0.826127
             }, {
-              "symbol" : "NILUSDT",
+              "symbol" : "TAIKOUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.856794
+              "bbWidthPercent" : 0.821399
+            }, {
+              "symbol" : "AWEUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.821314
             }, {
               "symbol" : "NXPCUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.853355
+              "bbWidthPercent" : 0.817956
             }, {
-              "symbol" : "CHILLGUYUSDT",
+              "symbol" : "SLPUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.840908
+              "bbWidthPercent" : 0.811948
+            }, {
+              "symbol" : "ALICEUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.810632
+            }, {
+              "symbol" : "ILVUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.80899
+            }, {
+              "symbol" : "NILUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.805643
+            }, {
+              "symbol" : "HIVEUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.804534
+            }, {
+              "symbol" : "OPUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.801555
             }, {
               "symbol" : "MINAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.84024
-            }, {
-              "symbol" : "BEATUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.832244
-            }, {
-              "symbol" : "PROVEUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.829619
-            }, {
-              "symbol" : "CELRUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.822319
-            }, {
-              "symbol" : "1INCHUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.821969
-            }, {
-              "symbol" : "AXLUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.817765
-            }, {
-              "symbol" : "ARKMUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.813849
-            }, {
-              "symbol" : "RIVERUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.812591
-            }, {
-              "symbol" : "SUSHIUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.811827
-            }, {
-              "symbol" : "CETUSUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.810049
+              "bbWidthPercent" : 0.797494
             }, {
               "symbol" : "ETHFIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.809285
+              "bbWidthPercent" : 0.793679
             }, {
               "symbol" : "BSBUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.801069
+              "bbWidthPercent" : 0.793522
             }, {
-              "symbol" : "MEGAUSDT",
+              "symbol" : "MANAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.796545
+              "bbWidthPercent" : 0.790178
+            }, {
+              "symbol" : "CHILLGUYUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.78878
+            }, {
+              "symbol" : "BEATUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.786024
+            }, {
+              "symbol" : "1INCHUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.779847
+            }, {
+              "symbol" : "AXLUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.776765
+            }, {
+              "symbol" : "STEEMUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.774623
+            }, {
+              "symbol" : "PROVEUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.77357
+            }, {
+              "symbol" : "CETUSUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.769054
+            }, {
+              "symbol" : "SUSHIUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.761491
+            }, {
+              "symbol" : "SUPERUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.754528
+            }, {
+              "symbol" : "RIVERUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.752631
             }, {
               "symbol" : "ICPUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.782163
+              "bbWidthPercent" : 0.747285
             }, {
-              "symbol" : "PYTHUSDT",
+              "symbol" : "MEGAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.78092
-            }, {
-              "symbol" : "SKHYUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.77796
+              "bbWidthPercent" : 0.741685
             }, {
               "symbol" : "KMNOUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.762618
-            }, {
-              "symbol" : "TWTUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.760552
-            }, {
-              "symbol" : "NEOUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.759634
-            }, {
-              "symbol" : "IOTXUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.757456
+              "bbWidthPercent" : 0.726479
             }, {
               "symbol" : "MANTAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.756853
+              "bbWidthPercent" : 0.724542
+            }, {
+              "symbol" : "TWTUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.721996
             }, {
               "symbol" : "RLCUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.756838
-            }, {
-              "symbol" : "ALTUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.755159
+              "bbWidthPercent" : 0.718029
             }, {
               "symbol" : "RSRUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.754928
+              "bbWidthPercent" : 0.717578
             }, {
-              "symbol" : "WOOUSDT",
+              "symbol" : "SUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.754023
-            }, {
-              "symbol" : "FUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.75224
+              "bbWidthPercent" : 0.716065
             }, {
               "symbol" : "APEXUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.74867
+              "bbWidthPercent" : 0.709065
             }, {
-              "symbol" : "ACHUSDT",
+              "symbol" : "FUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.744675
-            }, {
-              "symbol" : "POPCATUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.744648
-            }, {
-              "symbol" : "MEMEUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.741141
+              "bbWidthPercent" : 0.704779
             }, {
               "symbol" : "AZTECUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.739838
+              "bbWidthPercent" : 0.704637
             }, {
-              "symbol" : "DEXEUSDT",
+              "symbol" : "POPCATUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.738255
-            }, {
-              "symbol" : "HOLOUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.736624
-            }, {
-              "symbol" : "ONTUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.732787
-            }, {
-              "symbol" : "CTSIUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.722596
-            }, {
-              "symbol" : "ONDOUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.720389
-            }, {
-              "symbol" : "ARPAUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.708634
-            }, {
-              "symbol" : "APEUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.708204
-            }, {
-              "symbol" : "SPELLUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.707216
-            }, {
-              "symbol" : "VIRTUALUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.706455
+              "bbWidthPercent" : 0.703219
             }, {
               "symbol" : "PROMUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.705651
+              "bbWidthPercent" : 0.699707
             }, {
-              "symbol" : "CELOUSDT",
+              "symbol" : "ACHUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.699666
+              "bbWidthPercent" : 0.69357
             }, {
-              "symbol" : "AGLDUSDT",
+              "symbol" : "HOLOUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.69767
+              "bbWidthPercent" : 0.69259
             }, {
-              "symbol" : "METISUSDT",
+              "symbol" : "MEMEUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.697369
+              "bbWidthPercent" : 0.692415
             }, {
-              "symbol" : "ENJUSDT",
+              "symbol" : "ONTUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.696168
+              "bbWidthPercent" : 0.687422
             }, {
-              "symbol" : "SNXUSDT",
+              "symbol" : "PNUTUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.695189
+              "bbWidthPercent" : 0.68283
             }, {
-              "symbol" : "KSMUSDT",
+              "symbol" : "DEXEUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.693844
+              "bbWidthPercent" : 0.680944
+            }, {
+              "symbol" : "CTSIUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.679791
+            }, {
+              "symbol" : "NOTUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.678952
+            }, {
+              "symbol" : "QTUMUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.675544
+            }, {
+              "symbol" : "SPELLUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.661267
+            }, {
+              "symbol" : "APEUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.658539
             }, {
               "symbol" : "VTHOUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.690254
+              "bbWidthPercent" : 0.654104
             }, {
-              "symbol" : "IOUSDT",
+              "symbol" : "AGLDUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.687898
+              "bbWidthPercent" : 0.653974
             }, {
-              "symbol" : "ORDIUSDT",
+              "symbol" : "RPLUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.685662
-            }, {
-              "symbol" : "MASKUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.685498
-            }, {
-              "symbol" : "SEIUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.681035
+              "bbWidthPercent" : 0.653741
             }, {
               "symbol" : "BANANAS31USDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.670009
+              "bbWidthPercent" : 0.653645
             }, {
-              "symbol" : "ENSUSDT",
+              "symbol" : "METISUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.664094
+              "bbWidthPercent" : 0.652928
             }, {
-              "symbol" : "FILUSDT",
+              "symbol" : "KSMUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.662969
+              "bbWidthPercent" : 0.652394
             }, {
-              "symbol" : "BRETTUSDT",
+              "symbol" : "CELOUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.662591
-            }, {
-              "symbol" : "DOGSUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.657952
-            }, {
-              "symbol" : "MOODENGUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.656531
-            }, {
-              "symbol" : "CFXUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.654156
-            }, {
-              "symbol" : "KAIAUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.647732
-            }, {
-              "symbol" : "BOMEUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.641824
+              "bbWidthPercent" : 0.644641
             }, {
               "symbol" : "KAVAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.640172
+              "bbWidthPercent" : 0.640064
             }, {
-              "symbol" : "MAVUSDT",
+              "symbol" : "BRETTUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.639378
+              "bbWidthPercent" : 0.638972
             }, {
-              "symbol" : "BLENDUSDT",
+              "symbol" : "MASKUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.627002
+              "bbWidthPercent" : 0.635886
             }, {
-              "symbol" : "CRVUSDT",
+              "symbol" : "IOUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.621284
+              "bbWidthPercent" : 0.635642
             }, {
-              "symbol" : "FARTCOINUSDT",
+              "symbol" : "ORDIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.620353
+              "bbWidthPercent" : 0.634907
             }, {
-              "symbol" : "GUNUSDT",
+              "symbol" : "MOODENGUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.619012
+              "bbWidthPercent" : 0.624541
             }, {
-              "symbol" : "BANDUSDT",
+              "symbol" : "ENSUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.61595
+              "bbWidthPercent" : 0.62437
             }, {
-              "symbol" : "1000CATUSDT",
+              "symbol" : "FILUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.615382
+              "bbWidthPercent" : 0.618516
             }, {
-              "symbol" : "COOKIEUSDT",
+              "symbol" : "KAIAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.611579
+              "bbWidthPercent" : 0.611888
             }, {
-              "symbol" : "PENDLEUSDT",
+              "symbol" : "CFXUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.610211
-            }, {
-              "symbol" : "FRAXUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.606843
+              "bbWidthPercent" : 0.606862
             }, {
               "symbol" : "CCUSDT",
               "timeframe" : "H1",
               "bbWidthPercent" : 0.604985
             }, {
+              "symbol" : "GUNUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.600075
+            }, {
+              "symbol" : "BOMEUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.59547
+            }, {
+              "symbol" : "LPTUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.594136
+            }, {
+              "symbol" : "COOKIEUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.593042
+            }, {
+              "symbol" : "BANDUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.590102
+            }, {
+              "symbol" : "FRAXUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.579082
+            }, {
+              "symbol" : "BLENDUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.57726
+            }, {
+              "symbol" : "CRVUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.569832
+            }, {
               "symbol" : "KNCUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.60325
-            }, {
-              "symbol" : "HOMEUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.600266
+              "bbWidthPercent" : 0.567233
             }, {
               "symbol" : "ARUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.599
-            }, {
-              "symbol" : "GIGGLEUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.584946
-            }, {
-              "symbol" : "FLUIDUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.584421
+              "bbWidthPercent" : 0.552968
             }, {
               "symbol" : "PIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.572757
+              "bbWidthPercent" : 0.549993
             }, {
-              "symbol" : "CATIUSDT",
+              "symbol" : "GIGGLEUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.57054
+              "bbWidthPercent" : 0.543978
             }, {
               "symbol" : "AAVEUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.564558
-            }, {
-              "symbol" : "EDUUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.560228
-            }, {
-              "symbol" : "CVXUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.547019
-            }, {
-              "symbol" : "FETUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.543339
-            }, {
-              "symbol" : "BATUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.534734
+              "bbWidthPercent" : 0.530824
             }, {
               "symbol" : "RESOLVUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.528444
+              "bbWidthPercent" : 0.52643
             }, {
-              "symbol" : "BCHUSDT",
+              "symbol" : "FETUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.514919
+              "bbWidthPercent" : 0.520856
             }, {
-              "symbol" : "XTZUSDT",
+              "symbol" : "CVXUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.494333
+              "bbWidthPercent" : 0.519584
             }, {
               "symbol" : "EDENUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.491321
+              "bbWidthPercent" : 0.478787
             }, {
-              "symbol" : "WLDUSDT",
+              "symbol" : "AVAXUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.488412
+              "bbWidthPercent" : 0.465949
             }, {
               "symbol" : "ADAUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.473118
-            }, {
-              "symbol" : "YFIUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.469348
+              "bbWidthPercent" : 0.455444
             }, {
               "symbol" : "AEROUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.463168
-            }, {
-              "symbol" : "DOGEUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.454255
-            }, {
-              "symbol" : "BABYUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.452796
-            }, {
-              "symbol" : "XVSUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.445794
-            }, {
-              "symbol" : "SAFEUSDT",
-              "timeframe" : "H1",
-              "bbWidthPercent" : 0.438348
+              "bbWidthPercent" : 0.433434
             }, {
               "symbol" : "ACUUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.430364
+              "bbWidthPercent" : 0.43087
             }, {
-              "symbol" : "LTCUSDT",
+              "symbol" : "YFIUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.415137
+              "bbWidthPercent" : 0.425969
             }, {
-              "symbol" : "STBLUSDT",
+              "symbol" : "SAFEUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.390204
+              "bbWidthPercent" : 0.424269
+            }, {
+              "symbol" : "POLUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.395083
+            }, {
+              "symbol" : "SPXUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.388058
             }, {
               "symbol" : "RUNEUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.364332
+              "bbWidthPercent" : 0.364879
+            }, {
+              "symbol" : "GMXUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.355328
+            }, {
+              "symbol" : "COMPUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.32632
+            }, {
+              "symbol" : "ASTERUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.324773
             }, {
               "symbol" : "CROUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.322017
+              "bbWidthPercent" : 0.304221
             }, {
               "symbol" : "COINUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.280385
+              "bbWidthPercent" : 0.280371
             }, {
               "symbol" : "ETHUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.271647
+              "bbWidthPercent" : 0.271698
             }, {
               "symbol" : "TUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.270481
+              "bbWidthPercent" : 0.270201
+            }, {
+              "symbol" : "SPCXUSDT",
+              "timeframe" : "H1",
+              "bbWidthPercent" : 0.190519
             }, {
               "symbol" : "XPDUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.083103
+              "bbWidthPercent" : 0.082208
             }, {
-              "symbol" : "SUNUSDT",
+              "symbol" : "PAXGUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.080825
+              "bbWidthPercent" : 0.081404
             }, {
-              "symbol" : "AAPLUSDT",
+              "symbol" : "XAUUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.058629
+              "bbWidthPercent" : 0.077358
             }, {
-              "symbol" : "COPPERUSDT",
+              "symbol" : "XAUTUSDT",
               "timeframe" : "H1",
-              "bbWidthPercent" : 0.049994
+              "bbWidthPercent" : 0.07691
             } ],
             "chartTimeframeDisplayName" : "1h",
             "bbTimeframeDisplayName" : "1h"
           }, {
             "timeframe" : "H4",
             "results" : [ {
-              "symbol" : "OUSDT",
-              "timeframe" : "H4",
-              "bbWidthPercent" : 6.069272
-            }, {
               "symbol" : "HAEDALUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 4.575612
@@ -1113,49 +1097,29 @@
               "timeframe" : "H4",
               "bbWidthPercent" : 2.924924
             }, {
-              "symbol" : "LABUSDT",
-              "timeframe" : "H4",
-              "bbWidthPercent" : 2.869946
-            }, {
               "symbol" : "USELESSUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 2.662992
             }, {
-              "symbol" : "ZROUSDT",
+              "symbol" : "TACUSDT",
               "timeframe" : "H4",
-              "bbWidthPercent" : 2.36929
+              "bbWidthPercent" : 2.122847
             }, {
               "symbol" : "MUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 2.060162
             }, {
-              "symbol" : "DOODUSDT",
-              "timeframe" : "H4",
-              "bbWidthPercent" : 1.992648
-            }, {
-              "symbol" : "EULUSDT",
-              "timeframe" : "H4",
-              "bbWidthPercent" : 1.980394
-            }, {
-              "symbol" : "AIOUSDT",
-              "timeframe" : "H4",
-              "bbWidthPercent" : 1.824974
-            }, {
               "symbol" : "ZECUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 1.756547
             }, {
+              "symbol" : "AMDUSDT",
+              "timeframe" : "H4",
+              "bbWidthPercent" : 1.66024
+            }, {
               "symbol" : "SKRUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 1.655872
-            }, {
-              "symbol" : "FOGOUSDT",
-              "timeframe" : "H4",
-              "bbWidthPercent" : 1.576565
-            }, {
-              "symbol" : "TRUSTUSDT",
-              "timeframe" : "H4",
-              "bbWidthPercent" : 1.553011
             }, {
               "symbol" : "B2USDT",
               "timeframe" : "H4",
@@ -1173,13 +1137,17 @@
               "timeframe" : "H4",
               "bbWidthPercent" : 1.34272
             }, {
+              "symbol" : "ONGUSDT",
+              "timeframe" : "H4",
+              "bbWidthPercent" : 1.340826
+            }, {
+              "symbol" : "AVNTUSDT",
+              "timeframe" : "H4",
+              "bbWidthPercent" : 1.326957
+            }, {
               "symbol" : "WETUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 1.310354
-            }, {
-              "symbol" : "BILLUSDT",
-              "timeframe" : "H4",
-              "bbWidthPercent" : 1.307366
             }, {
               "symbol" : "FHEUSDT",
               "timeframe" : "H4",
@@ -1193,17 +1161,13 @@
               "timeframe" : "H4",
               "bbWidthPercent" : 1.254428
             }, {
-              "symbol" : "WALUSDT",
-              "timeframe" : "H4",
-              "bbWidthPercent" : 1.229074
-            }, {
               "symbol" : "IOTAUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 1.203433
             }, {
-              "symbol" : "JELLYJELLYUSDT",
+              "symbol" : "HOTUSDT",
               "timeframe" : "H4",
-              "bbWidthPercent" : 1.2016
+              "bbWidthPercent" : 1.198595
             }, {
               "symbol" : "ATHUSDT",
               "timeframe" : "H4",
@@ -1217,10 +1181,6 @@
               "timeframe" : "H4",
               "bbWidthPercent" : 1.138425
             }, {
-              "symbol" : "TRIAUSDT",
-              "timeframe" : "H4",
-              "bbWidthPercent" : 1.13806
-            }, {
               "symbol" : "HBARUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 1.123595
@@ -1229,9 +1189,13 @@
               "timeframe" : "H4",
               "bbWidthPercent" : 1.094978
             }, {
-              "symbol" : "CRCLUSDT",
+              "symbol" : "AUCTIONUSDT",
               "timeframe" : "H4",
-              "bbWidthPercent" : 1.082781
+              "bbWidthPercent" : 1.074258
+            }, {
+              "symbol" : "RENDERUSDT",
+              "timeframe" : "H4",
+              "bbWidthPercent" : 1.073751
             }, {
               "symbol" : "PIXELUSDT",
               "timeframe" : "H4",
@@ -1245,25 +1209,49 @@
               "timeframe" : "H4",
               "bbWidthPercent" : 1.012774
             }, {
-              "symbol" : "AEVOUSDT",
+              "symbol" : "KATUSDT",
               "timeframe" : "H4",
-              "bbWidthPercent" : 0.986027
+              "bbWidthPercent" : 0.980922
             }, {
               "symbol" : "MTLUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 0.936321
             }, {
+              "symbol" : "DIAUSDT",
+              "timeframe" : "H4",
+              "bbWidthPercent" : 0.932281
+            }, {
               "symbol" : "SIGNUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 0.920289
+            }, {
+              "symbol" : "XANUSDT",
+              "timeframe" : "H4",
+              "bbWidthPercent" : 0.915434
             }, {
               "symbol" : "C98USDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 0.910166
             }, {
+              "symbol" : "LUMIAUSDT",
+              "timeframe" : "H4",
+              "bbWidthPercent" : 0.893161
+            }, {
+              "symbol" : "DASHUSDT",
+              "timeframe" : "H4",
+              "bbWidthPercent" : 0.85298
+            }, {
               "symbol" : "ZENUSDT",
               "timeframe" : "H4",
               "bbWidthPercent" : 0.841352
+            }, {
+              "symbol" : "MAVUSDT",
+              "timeframe" : "H4",
+              "bbWidthPercent" : 0.825494
+            }, {
+              "symbol" : "ARPAUSDT",
+              "timeframe" : "H4",
+              "bbWidthPercent" : 0.756125
             }, {
               "symbol" : "FIDAUSDT",
               "timeframe" : "H4",
@@ -1277,10 +1265,6 @@
               "symbol" : "AIOTUSDT",
               "timeframe" : "D1",
               "bbWidthPercent" : 15.75376
-            }, {
-              "symbol" : "LYNUSDT",
-              "timeframe" : "D1",
-              "bbWidthPercent" : 7.162458
             }, {
               "symbol" : "SSVUSDT",
               "timeframe" : "D1",
@@ -1318,6 +1302,10 @@
               "timeframe" : "D1",
               "bbWidthPercent" : 2.911818
             }, {
+              "symbol" : "GPSUSDT",
+              "timeframe" : "D1",
+              "bbWidthPercent" : 2.703638
+            }, {
               "symbol" : "SXTUSDT",
               "timeframe" : "D1",
               "bbWidthPercent" : 2.603564
@@ -1351,13 +1339,13 @@
               "timeframe" : "W1",
               "bbWidthPercent" : 11.744494
             }, {
+              "symbol" : "ORCAUSDT",
+              "timeframe" : "W1",
+              "bbWidthPercent" : 10.644584
+            }, {
               "symbol" : "AVAUSDT",
               "timeframe" : "W1",
               "bbWidthPercent" : 9.157181
-            }, {
-              "symbol" : "FFUSDT",
-              "timeframe" : "W1",
-              "bbWidthPercent" : 9.119906
             }, {
               "symbol" : "XMRUSDT",
               "timeframe" : "W1",
@@ -1369,54 +1357,50 @@
           "symbolsFailed" : 0
         }
       },
-      "lastSuccessfulAt" : "2026-11-30T02:00:29.635466481Z"
+      "lastSuccessfulAt" : "2026-11-30T03:00:27.815911766Z"
     },
     "transition" : {
       "status" : {
-        "attemptedAt" : "2026-11-30T02:07:47.525208710Z",
+        "attemptedAt" : "2026-11-30T03:08:11.926187355Z",
         "state" : "SUCCESS",
         "symbolsScanned" : 513,
         "symbolsSkipped" : 0
       },
       "latestSuccessfulResult" : {
         "data" : {
-          "scanTime" : "2026-11-30T02:09:42.105625818",
+          "scanTime" : "2026-11-30T03:10:13.35924077",
           "signals" : [ {
-            "symbol" : "ARIAUSDT",
-            "direction" : "SHORT",
-            "pattern" : "GRR"
-          }, {
-            "symbol" : "BANUSDT",
-            "direction" : "SHORT",
-            "pattern" : "GGR"
-          }, {
             "symbol" : "FOLKSUSDT",
             "direction" : "SHORT",
             "pattern" : "GRR"
           }, {
+            "symbol" : "IRYSUSDT",
+            "direction" : "LONG",
+            "pattern" : "RRG"
+          }, {
+            "symbol" : "MEUSDT",
+            "direction" : "LONG",
+            "pattern" : "RRG"
+          }, {
             "symbol" : "ROBOUSDT",
-            "direction" : "SHORT",
-            "pattern" : "GGR"
-          }, {
-            "symbol" : "SKHYUSDT",
-            "direction" : "SHORT",
-            "pattern" : "GGR"
-          }, {
-            "symbol" : "SNDKUSDT",
             "direction" : "SHORT",
             "pattern" : "GGR"
           }, {
             "symbol" : "TREEUSDT",
             "direction" : "LONG",
             "pattern" : "RRG"
+          }, {
+            "symbol" : "UPUSDT",
+            "direction" : "SHORT",
+            "pattern" : "GGR"
           } ],
-          "durationSeconds" : 114.580133651,
+          "durationSeconds" : 121.432758269,
           "symbolsScanned" : 513,
           "symbolsSkipped" : 0
         }
       },
-      "lastSuccessfulAt" : "2026-11-30T02:07:47.525208710Z"
+      "lastSuccessfulAt" : "2026-11-30T03:08:11.926187355Z"
     }
   },
-  "updatedAt" : "2026-11-30T02:09:42.332737984Z"
+  "updatedAt" : "2026-11-30T03:10:13.610805220Z"
 }
