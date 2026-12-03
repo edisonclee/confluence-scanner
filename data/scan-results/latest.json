@@ -2,10 +2,11 @@
   "scanners" : {
     "bb50" : {
       "status" : {
-        "attemptedAt" : "2026-12-03T08:00:28.279034420Z",
-        "state" : "SUCCESS",
-        "symbolsScanned" : 513,
-        "symbolsFailed" : 0
+        "attemptedAt" : "2026-12-03T09:00:24.616899577Z",
+        "state" : "PARTIAL",
+        "symbolsScanned" : 510,
+        "symbolsFailed" : 3,
+        "error" : "BB50 scan was incomplete. Previous successful results retained."
       },
       "latestSuccessfulResult" : {
         "data" : {
@@ -666,10 +667,11 @@
     },
     "transition" : {
       "status" : {
-        "attemptedAt" : "2026-12-03T08:08:09.603967139Z",
-        "state" : "SUCCESS",
-        "symbolsScanned" : 513,
-        "symbolsSkipped" : 0
+        "attemptedAt" : "2026-12-03T09:11:41.213285093Z",
+        "state" : "PARTIAL",
+        "symbolsScanned" : 510,
+        "symbolsSkipped" : 3,
+        "error" : "Transition scan was incomplete. Previous successful results retained."
       },
       "latestSuccessfulResult" : {
         "data" : {
@@ -755,5 +757,5 @@
       "lastSuccessfulAt" : "2026-12-03T08:08:09.603967139Z"
     }
   },
-  "updatedAt" : "2026-12-03T08:09:41.219945331Z"
+  "updatedAt" : "2026-12-03T09:13:59.700703349Z"
 }
