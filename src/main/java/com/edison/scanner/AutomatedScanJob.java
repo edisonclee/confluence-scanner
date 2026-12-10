@@ -26,135 +26,157 @@ import com.fasterxml.jackson.databind.node.ObjectNode;
 @ConditionalOnProperty(name = "scanner.job.enabled", havingValue = "true")
 public class AutomatedScanJob implements ApplicationRunner {
 
-	private static final Logger LOGGER = LoggerFactory.getLogger(AutomatedScanJob.class);
+    private static final Logger LOGGER =
+            LoggerFactory.getLogger(AutomatedScanJob.class);
 
-	private final StrategyScannerService bb50Service;
-	private final TransitionScannerService transitionService;
-	private final GitHubScanResultStore resultStore;
-	private final ScannerResponseMapper responseMapper;
-	private final ObjectMapper objectMapper;
+    private final StrategyScannerService bb50Service;
+    private final TransitionScannerService transitionService;
+    private final GitHubScanResultStore resultStore;
+    private final ScannerResponseMapper responseMapper;
+    private final ObjectMapper objectMapper;
 
-	public AutomatedScanJob(StrategyScannerService bb50Service, TransitionScannerService transitionService,
-			GitHubScanResultStore resultStore, ScannerResponseMapper responseMapper, ObjectMapper objectMapper) {
+    public AutomatedScanJob(
+            StrategyScannerService bb50Service,
+            TransitionScannerService transitionService,
+            GitHubScanResultStore resultStore,
+            ScannerResponseMapper responseMapper,
+            ObjectMapper objectMapper) {
 
-		this.bb50Service = bb50Service;
-		this.transitionService = transitionService;
-		this.resultStore = resultStore;
-		this.responseMapper = responseMapper;
-		this.objectMapper = objectMapper;
-	}
+        this.bb50Service = bb50Service;
+        this.transitionService = transitionService;
+        this.resultStore = resultStore;
+        this.responseMapper = responseMapper;
+        this.objectMapper = objectMapper;
+    }
 
-	@Override
-	public void run(ApplicationArguments args) {
+    @Override
+    public void run(ApplicationArguments args) {
 
-		LOGGER.info("Starting automated scanner job.");
+        LOGGER.info("Starting automated scanner job.");
 
-		ObjectNode bb50Status = objectMapper.createObjectNode();
-		ObjectNode transitionStatus = objectMapper.createObjectNode();
+        ObjectNode bb50Status = objectMapper.createObjectNode();
+        ObjectNode transitionStatus = objectMapper.createObjectNode();
 
-		var bb50ResultNode = objectMapper.createObjectNode();
-		var transitionResultNode = objectMapper.createObjectNode();
+        ObjectNode bb50ResultNode = objectMapper.createObjectNode();
+        ObjectNode transitionResultNode = objectMapper.createObjectNode();
 
-		runBb50(bb50Status, bb50ResultNode);
-		runTransition(transitionStatus, transitionResultNode);
+        runBb50(bb50Status, bb50ResultNode);
+        runTransition(transitionStatus, transitionResultNode);
 
-		try {
+        try {
 
-			resultStore.saveRun(bb50Status, bb50ResultNode, transitionStatus, transitionResultNode);
+            resultStore.saveRun(
+                    bb50Status,
+                    bb50ResultNode,
+                    transitionStatus,
+                    transitionResultNode);
 
-			LOGGER.info("Automated scan results saved successfully.");
+            LOGGER.info("Automated scan results saved successfully.");
 
-		} catch (Exception ex) {
+        } catch (Exception ex) {
 
-			LOGGER.error("Failed to persist automated scan results.", ex);
+            LOGGER.error("Failed to persist automated scan results.", ex);
 
-			throw ex;
-		}
+            throw ex;
+        }
 
-		LOGGER.info("Automated scanner job completed.");
-	}
+        LOGGER.info("Automated scanner job completed.");
+    }
 
-	private void runBb50(ObjectNode status, ObjectNode resultNode) {
+    private void runBb50(ObjectNode status, ObjectNode resultNode) {
 
-		Instant attemptedAt = Instant.now();
+        Instant attemptedAt = Instant.now();
 
-		status.put("attemptedAt", attemptedAt.toString());
+        status.put("attemptedAt", attemptedAt.toString());
 
-		try {
+        try {
 
-			ScannerRequest request = new ScannerRequest(
-					EnumSet.of(Timeframe.H1, Timeframe.H4, Timeframe.D1, Timeframe.W1, Timeframe.MN1));
+            ScannerRequest request = new ScannerRequest(
+                    EnumSet.of(
+                            Timeframe.H1,
+                            Timeframe.H4,
+                            Timeframe.D1,
+                            Timeframe.W1,
+                            Timeframe.MN1));
 
-			ScanExecutionResult result = bb50Service.run(request);
+            ScanExecutionResult result = bb50Service.run(request);
 
-			boolean complete = result.getSymbolsFailed() == 0 && result.getSymbolsScanned() > 0;
+            boolean successful = result.getSymbolsScanned() > 0;
 
-			status.put("state", complete ? "SUCCESS" : "PARTIAL");
+            status.put("state", successful ? "SUCCESS" : "FAILED");
+            status.put("symbolsScanned", result.getSymbolsScanned());
+            status.put("symbolsFailed", result.getSymbolsFailed());
 
-			status.put("symbolsScanned", result.getSymbolsScanned());
-			status.put("symbolsFailed", result.getSymbolsFailed());
+            if (!successful) {
+                status.put("error", "BB50 scan did not successfully process any symbols.");
+            }
 
-			if (!complete) {
-				status.put("error", "BB50 scan was incomplete. Previous successful results retained.");
-			}
+            resultNode.set(
+                    "data",
+                    objectMapper.valueToTree(responseMapper.toResponse(result)));
 
-			resultNode.set("data", objectMapper.valueToTree(responseMapper.toResponse(result)));
+            LOGGER.info(
+                    "BB50 job finished: state={}, scanned={}, failed={}",
+                    successful ? "SUCCESS" : "FAILED",
+                    result.getSymbolsScanned(),
+                    result.getSymbolsFailed());
 
-			LOGGER.info("BB50 job finished: state={}, scanned={}, failed={}", complete ? "SUCCESS" : "PARTIAL",
-					result.getSymbolsScanned(), result.getSymbolsFailed());
+        } catch (Exception ex) {
 
-		} catch (Exception ex) {
+            status.put("state", "FAILED");
+            status.put("error", safeMessage(ex));
 
-			status.put("state", "FAILED");
-			status.put("error", safeMessage(ex));
+            LOGGER.error("BB50 automated scan failed.", ex);
+        }
+    }
 
-			LOGGER.error("BB50 automated scan failed.", ex);
-		}
-	}
+    private void runTransition(ObjectNode status, ObjectNode resultNode) {
 
-	private void runTransition(ObjectNode status, ObjectNode resultNode) {
+        Instant attemptedAt = Instant.now();
 
-		Instant attemptedAt = Instant.now();
+        status.put("attemptedAt", attemptedAt.toString());
 
-		status.put("attemptedAt", attemptedAt.toString());
+        try {
 
-		try {
+            TransitionPlayResponse result = transitionService.run();
 
-			TransitionPlayResponse result = transitionService.run();
+            boolean successful = result.getSymbolsScanned() > 0;
 
-			boolean complete = result.getSymbolsSkipped() == 0 && result.getSymbolsScanned() > 0;
+            status.put("state", successful ? "SUCCESS" : "FAILED");
+            status.put("symbolsScanned", result.getSymbolsScanned());
+            status.put("symbolsSkipped", result.getSymbolsSkipped());
 
-			status.put("state", complete ? "SUCCESS" : "PARTIAL");
+            if (!successful) {
+                status.put("error", "Transition scan did not successfully process any symbols.");
+            }
 
-			status.put("symbolsScanned", result.getSymbolsScanned());
-			status.put("symbolsSkipped", result.getSymbolsSkipped());
+            resultNode.set(
+                    "data",
+                    objectMapper.valueToTree(result));
 
-			if (!complete) {
-				status.put("error", "Transition scan was incomplete. Previous successful results retained.");
-			}
+            LOGGER.info(
+                    "Transition job finished: state={}, scanned={}, skipped={}",
+                    successful ? "SUCCESS" : "FAILED",
+                    result.getSymbolsScanned(),
+                    result.getSymbolsSkipped());
 
-			resultNode.set("data", objectMapper.valueToTree(result));
+        } catch (Exception ex) {
 
-			LOGGER.info("Transition job finished: state={}, scanned={}, skipped={}", complete ? "SUCCESS" : "PARTIAL",
-					result.getSymbolsScanned(), result.getSymbolsSkipped());
+            status.put("state", "FAILED");
+            status.put("error", safeMessage(ex));
 
-		} catch (Exception ex) {
+            LOGGER.error("Transition automated scan failed.", ex);
+        }
+    }
 
-			status.put("state", "FAILED");
-			status.put("error", safeMessage(ex));
+    private String safeMessage(Exception ex) {
 
-			LOGGER.error("Transition automated scan failed.", ex);
-		}
-	}
+        String message = ex.getMessage();
 
-	private String safeMessage(Exception ex) {
+        if (message == null || message.isBlank()) {
+            return ex.getClass().getSimpleName();
+        }
 
-		String message = ex.getMessage();
-
-		if (message == null || message.isBlank()) {
-			return ex.getClass().getSimpleName();
-		}
-
-		return message;
-	}
+        return message;
+    }
 }

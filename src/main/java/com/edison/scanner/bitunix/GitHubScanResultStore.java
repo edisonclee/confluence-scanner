@@ -174,12 +174,20 @@ public class GitHubScanResultStore {
 
 		if ("SUCCESS".equals(status.path("state").asText())) {
 
-			scanner.set("latestSuccessfulResult", result.deepCopy());
+			// Preserve the previous successful scan before replacing it.
+			if (previousResult != null && !previousResult.isNull()) {
+				scanner.set("previousSuccessfulResult", previousResult.deepCopy());
+				if (previousSuccess != null && !previousSuccess.isNull()) {
+					scanner.set("previousSuccessfulAt", previousSuccess.deepCopy());
+				}
+			}
 
+			scanner.set("latestSuccessfulResult", result.deepCopy());
 			scanner.put("lastSuccessfulAt", status.path("attemptedAt").asText());
 
 		} else {
 
+			// Keep both successful results unchanged on failed or partial runs.
 			if (previousResult != null) {
 				scanner.set("latestSuccessfulResult", previousResult);
 			}
